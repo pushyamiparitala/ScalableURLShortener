@@ -1,0 +1,11 @@
+https://example.org/
+https://news.ycombinator.com/
+https://github.com/openai
+https://fastapi.tiangolo.com/
+https://docs.python.org/3/library/asyncio.html
+https://www.postgresql.org/docs/current/
+https://redis.io/docs/latest/
+https://grafana.com/oss/grafana/
+https://prometheus.io/docs/introduction/overview/
+https://k6.io/docs/
+

@@ -1,0 +1,41 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# IDE/editor
+.idea/
+.vscode/
+
+# Env files (keep example)
+.env
+.env.*
+!.env.example
+
+# Cache and tmp
+.cache/
+tmp/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Project artifacts
+codes.jsonl
+report.csv
+

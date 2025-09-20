@@ -1,0 +1,11 @@
+url,custom_code,expires_in_seconds
+https://example.org/,,
+https://news.ycombinator.com/,hn,86400
+https://github.com/openai,openai,604800
+https://fastapi.tiangolo.com/,fastapi,259200
+https://docs.python.org/3/library/asyncio.html,py-asyncio,172800
+https://www.postgresql.org/docs/current/,postgres,604800
+https://redis.io/docs/latest/,redis,604800
+https://grafana.com/oss/grafana/,grafana,259200
+https://prometheus.io/docs/introduction/overview/,prom,259200
+https://k6.io/docs/,k6,259200
