@@ -131,12 +131,6 @@ Ensure Redis and PostgreSQL are provisioned with adequate resources and tune `RA
    docker compose run --rm api python -m scripts.report_stats --codes-file /app/codes.jsonl --api-base http://api:8000 --output-csv /app/report.csv
    docker cp $(docker compose ps -q api):/app/report.csv ./report.csv
    ```
+Grafana Dashboard:
+<img width="1409" height="658" alt="Screenshot 2025-09-20 at 2 41 33 PM" src="https://github.com/user-attachments/assets/1bc221f8-8678-45b6-9727-8ee598accb01" />
 
-Tips:
-- If you use a public tunnel (e.g., ngrok), set `BASE_URL` in `docker-compose.yaml` to your external URL so `short_url` in API responses is shareable.
-- To avoid 429s while demoing, adjust `RATE_LIMIT_REQUESTS`/`RATE_LIMIT_WINDOW_SECONDS` in `docker-compose.yaml` and restart `api`.
-
-## Maintenance notes
-- Update DB schema via Alembic migrations (not bundled) or extend `scripts/init_db.py`.
-- To change rate limiting strategy, edit `app/cache/rate_limiter.py` (currently fixed-window using Redis `INCR`).
-- Keep configurations in sync between `.env`, docker-compose, and Kubernetes manifests.
